@@ -1,0 +1,124 @@
+.dashboard-header {
+  position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 80px; /* augmente pour accueillir le logo large */
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    z-index: 1000;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+}
+
+.logo-header {
+     width: 170px;
+    height: auto; /* conserve les proportions */
+    object-fit: contain;
+}
+
+.dashboard-title {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #ff5fa2;
+}
+
+.content, .sidebar {
+    margin-top: 80px; /* décaler le contenu sous le header */
+}
+
+/* Notifications et pseudo restent identiques */
+.notification-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #ff3260;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+
+.content {
+    margin-top: 70px; /* hauteur du header + marge */
+}
+  /* Sidebar */
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #ff8abe, #ff5fa2);
+    color: white;
+}
+
+
+.logo-sidebar {
+    width: 40px; /* ajuste selon la taille souhaitée */
+    height: auto;
+}
+.sidebar .nav-link {
+    color: #ffe8f3;
+    font-weight: 500;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: #ffffff33;
+    color: white;
+}
+
+/* Contenu */
+.content {
+    background: #f8f1f6;
+}
+
+/* Stat cards */
+.stat-card {
+    background: white;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.stat-card h6 {
+    color: #ff5fa2;
+    font-weight: 600;
+}
+
+.stat-card h2 {
+    font-weight: 700;
+    color: #333;
+}
+
+/* Tableau */
+.table thead {
+    background: #ffd2e8;
+}
+
+.table th {
+    color: #ff2e84;
+}
+
+.btn-primary {
+    background-color: #ff5fa2;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #ff2e84;
+}
+
+.btn-danger {
+    background-color: #ff3260;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #d9143c;
+}
